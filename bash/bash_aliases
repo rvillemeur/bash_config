@@ -20,6 +20,8 @@ alias l='ls -CF'
 # claude in a container
 alias cclaude='~/devzone/Podman/claude/dev-env.sh'
 alias sclaude='podman stop claude-dev'
+alias stopClaudePharo='podman stop claude pharo'
+alias startClaudePharo='~/devzone/Podman/pharo-claude/pharo-claude.sh'
 
 #mc alias under windows terminal and without color
 alias mc='mc -b --no-x11'
